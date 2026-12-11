@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en" data-motion="on">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chronos Atelier — Calibre CA-09 Flying Tourbillon</title>
+    <meta
+      name="description"
+      content="Chronos Atelier Geneva. Calibre CA-09 hand-wound flying tourbillon in brushed Grade-5 titanium and sapphire crystal."
+    />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2307080b'/%3E%3Ccircle cx='16' cy='16' r='8' fill='none' stroke='%23d4b07d' stroke-width='2'/%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="./assets/index-CQ7gkwBV.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/motion-vendor-BgseDGIs.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-BOQILxRQ.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <!-- Atmospheric Backdrop (continuously interpolated via --atmo-bg) -->
+    <div class="atmo-backdrop" aria-hidden="true"></div>
+
+    <!-- Depth-Sandwiched Backdrop Typography Layer (z-index: 1, behind 3D Watch at z-index: 4) -->
+    <div class="depth-back-layer" aria-hidden="true">
+      <span class="depth-back-word is-active">CA—09</span>
+      <span class="depth-back-word">21,600</span>
+      <span class="depth-back-word">EXPLODE</span>
+      <span class="depth-back-word">GENÈVE</span>
+      <span class="depth-back-word">ATELIER</span>
+    </div>
+
+    <!-- Persistent 3D Camera-Spline WebGL Stage (z-index: 4, alpha: true) -->
+    <canvas id="spatial-canvas" class="spatial-canvas" aria-hidden="true"></canvas>
+
+    <!-- Soft Ambient Spotlight -->
+    <div class="l2-spotlight" aria-hidden="true"></div>
+
+    <!-- Refined Precision Cursor -->
+    <div class="l2-cursor-dot" aria-hidden="true"></div>
+    <div class="l2-cursor-ring-wrap" aria-hidden="true">
+      <svg class="l2-cursor-ring" viewBox="0 0 52 52">
+        <circle class="l2-ring-track" cx="26" cy="26" r="22" />
+        <circle class="l2-ring-progress" cx="26" cy="26" r="22" />
+      </svg>
+      <span class="l2-cursor-chevron" aria-hidden="true"></span>
+      <span class="l2-cursor-pill-label"></span>
+    </div>
+
+    <!-- EDITORIAL HUD CHROME (Four Corners) -->
+    <header class="hud-top" aria-label="Atelier header">
+      <a class="hud-brand" href="#chapter-1" data-cursor="magnetic">
+        <span class="hud-status-dot" aria-hidden="true"></span>
+        <span>CHRONOS ATELIER</span>
+        <span class="hud-sub">Geneva · Calibre CA-09</span>
+      </a>
+
+      <div class="hud-actions">
+        <button
+          type="button"
+          class="hud-pill hud-pill--ghost"
+          data-motion-toggle
+          data-cursor="magnetic"
+          aria-pressed="true"
+        >
+          Motion: ON
+        </button>
+        <button
+          type="button"
+          class="hud-pill hud-pill--primary"
+          data-magnetic
+          data-cursor="magnetic"
+          data-open-allocation
+          aria-haspopup="dialog"
+          aria-controls="allocation-dialog"
+        >
+          Request Allocation
+        </button>
+      </div>
+    </header>
+
+    <aside class="hud-bottom" aria-label="Chapter telemetry">
+      <div class="hud-chapter">
+        <div class="hud-digit-window" aria-hidden="true">
+          <div class="hud-digit-rail">
+            <span>01</span>
+            <span>02</span>
+            <span>03</span>
+            <span>04</span>
+            <span>05</span>
+          </div>
+        </div>
+        <span class="hud-chapter-sep">/ 05 —</span>
+        <span class="hud-chapter-name">CALIBRE CA-09</span>
+      </div>
+
+      <div class="hud-telemetry">
+        <span class="hud-telemetry-label">Scroll depth</span>
+        <div class="hud-progress-track" aria-hidden="true">
+          <div class="hud-progress-fill"></div>
+        </div>
+        <span class="hud-percent">00%</span>
+      </div>
+    </aside>
+
+    <!-- 5 CONTINUOUS STICKY-RUNWAY CHAPTERS (Zero JS pin: true) -->
+    <main id="main-content" class="spatial-main">
+      <!-- CHAPTER 1: Intro Reveal (Depth-Sandwiched Typography + 3D Hero) -->
+      <section class="chapter-runway chapter-runway--1" id="chapter-1" data-runway="intro" aria-label="Chapter 1: Calibre CA-09">
+        <div class="sticky-stage">
+          <div class="chapter-fg chapter-fg--intro" data-cursor="explore">
+            <div class="intro-left">
+              <p class="eyebrow-mono">Independent Horology · 18 Pieces Annually</p>
+              <h1 class="cinema-h1">
+                <span class="hero-line-mask"><span class="hero-char">Sculpted</span> <span class="hero-char">gravity</span></span>
+                <span class="hero-line-mask"><span class="hero-char">in</span> <span class="hero-char">titanium.</span></span>
+              </h1>
+            </div>
+
+            <div class="intro-right">
+              <p class="cinema-lead">
+                Hand-wound flying tourbillon beating at 21,600 vph inside a 39mm Grade-5 brushed titanium architecture. Drag anywhere to inspect the movement.
+              </p>
+              <a class="text-action" href="#chapter-2" data-cursor="explore">
+                Begin inspection ↓
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CHAPTER 2: Macro Craft Inspection (Camera Tight Orbit on Tourbillon) -->
+      <section class="chapter-runway chapter-runway--2" id="chapter-2" data-runway="macro" aria-label="Chapter 2: Macro Tourbillon">
+        <div class="sticky-stage">
+          <div class="chapter-fg chapter-fg--macro">
+            <div class="macro-callout macro-callout--left" data-cursor="view">
+              <span class="callout-tag">Escapement Cage</span>
+              <h2 class="chapter-title">0.42g Titanium Tourbillon</h2>
+              <p>
+                Rotating once every sixty seconds at six o'clock, the cantilevered cage eliminates positional rate error without an upper bridge.
+              </p>
+            </div>
+
+            <div class="macro-specs">
+              <div class="spec-row">
+                <span>Frequency</span>
+                <strong>3 Hz · 21,600 vph</strong>
+              </div>
+              <div class="spec-row">
+                <span>Power Reserve</span>
+                <strong>78 Hours Twin Barrel</strong>
+              </div>
+              <div class="spec-row">
+                <span>Jewels</span>
+                <strong>33 Synthetic Rubies</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CHAPTER 3: Sticky Horizontal Showcase (Exploded 3D Side Profile + Velocity Skew) -->
+      <section class="chapter-runway chapter-runway--3" id="chapter-3" data-runway="horizontal" aria-label="Chapter 3: Exploded Architecture">
+        <div class="sticky-stage">
+          <div class="chapter-fg chapter-fg--horizontal" data-cursor="drag">
+            <div class="h-header">
+              <p class="eyebrow-mono">Exploded Movement Architecture</p>
+              <h2 class="chapter-title">Four concentric planes suspended along the central arbor.</h2>
+            </div>
+
+            <div class="h-showcase-viewport">
+              <div class="h-showcase-track">
+                <article class="h-showcase-card" data-cursor="drag">
+                  <span class="card-index">01 · Crystal</span>
+                  <h3>Box-Domed Sapphire</h3>
+                  <p>Triple anti-reflective corundum machined from a solid boule, floating 0.95mm forward during explosion.</p>
+                </article>
+                <article class="h-showcase-card" data-cursor="drag">
+                  <span class="card-index">02 · Case</span>
+                  <h3>Brushed Grade-5 Titanium</h3>
+                  <p>Hand-chamfered lugs and fluted twin-gasket crown finished with micro-satin vertical grain.</p>
+                </article>
+                <article class="h-showcase-card" data-cursor="drag">
+                  <span class="card-index">03 · Dial &amp; Hands</span>
+                  <h3>Openworked Chapter Ring</h3>
+                  <p>18k champagne-gold applied indices and lancet hands sweeping cleanly over exposed anthracite bridges.</p>
+                </article>
+                <article class="h-showcase-card" data-cursor="drag">
+                  <span class="card-index">04 · Back</span>
+                  <h3>Peripheral Gold Rotor</h3>
+                  <p>Exhibition sapphire caseback revealing Côtes de Genève striping and twin-barrel winding kinematics.</p>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CHAPTER 4: Asymmetric Editorial Manifesto (Elevated Top-Down 3D Camera) -->
+      <section class="chapter-runway chapter-runway--4" id="chapter-4" data-runway="manifesto" aria-label="Chapter 4: Horological Manifesto">
+        <div class="sticky-stage">
+          <div class="chapter-fg chapter-fg--manifesto">
+            <div class="manifesto-col">
+              <p class="eyebrow-mono">Atelier Philosophy</p>
+              <h2 class="manifesto-display">
+                Every bevel finished by hand with gentian wood and diamond paste—never stamped.
+              </h2>
+            </div>
+            <div class="manifesto-aside">
+              <p>
+                Sixteen hundred hours of bench work separate raw titanium billet from final chronometric certification across six positions.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CHAPTER 5: Interactive Finale & Allocation -->
+      <section class="chapter-runway chapter-runway--5" id="chapter-5" data-runway="finale" aria-label="Chapter 5: Private Allocation">
+        <div class="sticky-stage">
+          <div class="chapter-fg chapter-fg--finale">
+            <div class="finale-card" data-cursor="view">
+              <p class="eyebrow-mono">2027 Production · 18 Numbered Pieces</p>
+              <h2 class="chapter-title">Commission Calibre CA-09.</h2>
+              <p class="cinema-lead">
+                Private salon viewings in Geneva, Tokyo, and New York by direct appointment with our master watchmaker.
+              </p>
+              <div class="finale-actions">
+                <button
+                  type="button"
+                  class="hud-pill hud-pill--primary"
+                  data-magnetic
+                  data-cursor="magnetic"
+                  data-open-allocation
+                  aria-haspopup="dialog"
+                  aria-controls="allocation-dialog"
+                >
+                  Request Private Viewing
+                </button>
+                <a class="hud-pill hud-pill--ghost" href="#chapter-1" data-cursor="magnetic">
+                  Return to 01
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Private Allocation Dialog -->
+    <div
+      class="allocation-backdrop"
+      id="allocation-dialog"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="allocation-title"
+      hidden
+    >
+      <div class="allocation-panel">
+        <div class="allocation-header">
+          <h2 id="allocation-title">Request Allocation Viewing</h2>
+          <button type="button" class="close-btn" data-close-allocation aria-label="Close dialog">
+            Close
+          </button>
+        </div>
+        <form id="allocation-form" class="allocation-form">
+          <label class="field">
+            <span>Case Finish</span>
+            <select name="finish">
+              <option value="Brushed Grade-5 Titanium">Brushed Grade-5 Titanium</option>
+              <option value="Micro-Blasted Obsidian Titanium">Micro-Blasted Obsidian Titanium</option>
+              <option value="18k Champagne Gold Bezel">18k Champagne Gold Bezel</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>Preferred Salon</span>
+            <select name="salon">
+              <option value="Geneva">Geneva — Rue du Rhône</option>
+              <option value="Tokyo">Tokyo — Ginza</option>
+              <option value="New York">New York — Madison</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>Collector Name</span>
+            <input name="name" type="text" placeholder="Julian Vance" required />
+          </label>
+          <button type="submit" class="hud-pill hud-pill--primary">Submit Dossier</button>
+        </form>
+        <div id="allocation-confirmation" class="allocation-confirmation" hidden>
+          <p id="allocation-summary"></p>
+          <button type="button" class="hud-pill hud-pill--ghost" data-reset-allocation>
+            New Inquiry
+          </button>
+        </div>
+      </div>
+    </div>
+
+  </body>
+</html>
